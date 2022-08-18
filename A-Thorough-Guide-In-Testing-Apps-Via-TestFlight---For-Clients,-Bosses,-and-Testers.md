@@ -4,8 +4,6 @@
 </tbody></table>
 <br />
 
-Originally posted on: [A Thorough Guide In Testing Apps Via TestFlight](http://www.prettyitgirl.com/2017/04/a-thorough-guide-in-testing-apps-via.html)
-
 The current testing process of your iOS apps via TestFlight can be tedious. But I find this easier than the process of Fabric and TestFairy wherein you will need to give the developer your device's UDID. Without further ado, here is the step-by-step guide to test an app via TestFlight - that's right, from registration up to the downloading process.<br />
 <br />
 These steps were done using an iPhone. It is required to do these steps on your iOS Device where you plan to download the app.<br />
